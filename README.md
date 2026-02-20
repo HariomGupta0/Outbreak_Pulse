@@ -30,6 +30,3 @@ The system successfully aggregates data securely in SQLite and pushes it via Web
 
 ![Subagent Session](./assets/disease_outbreak_phase2_demo_1771583445847.webp)
 
-## How to Test it Locally
-The servers are currently running in the background of your system!
-Navigate to **[http://localhost:5173/](http://localhost:5173/)** in your desktop browser to watch the dashboard live!
